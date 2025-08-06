@@ -1,0 +1,72 @@
+.footer {
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+	text-align: center;
+	padding: 1rem;
+	background-color: black;
+	color: #ffffff;
+	z-index: 1000;
+	box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.promo-text {
+	font-size: 12px;
+}
+
+.promo-offer {
+	font-size: 20px;
+	font-weight: bold;
+	margin-top: 0.5rem;
+}
+
+.join-btn {
+	margin-top: 1rem;
+	background-color: #00a826;
+	color: #ffffff;
+	padding: 0.75rem 2rem;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+.green-bg {
+	background-color: #00a826;
+}
+.green-bg:hover,
+.green-bg:focus {
+	background-color: #00cc2c;
+}
+
+.red-bg {
+	background-color: #e63946;
+}
+.red-bg:hover,
+.red-bg:focus {
+	background-color: #ff5c61;
+}
+
+.orange-bg {
+	background-color: #f4a261;
+}
+.orange-bg:hover,
+.orange-bg:focus {
+	background-color: #fcb078;
+}
+
+.blue-bg {
+	background-color: #3a86ff;
+}
+.blue-bg:hover,
+.blue-bg:focus {
+	background-color: #5fa1ff;
+}
+
+.yellow-bg {
+	background-color: #ffbe0b;
+}
+.yellow-bg:hover,
+.yellow-bg:focus {
+	background-color: #ffd43b;
+}

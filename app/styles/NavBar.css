@@ -1,0 +1,47 @@
+.nav-bar {
+	display: flex;
+	justify-content: space-around;
+	background-color: #000000;
+	color: #ffffff;
+	font-size: 14px;
+}
+
+.nav-item {
+	position: relative;
+	padding: 0.75rem 1rem;
+	cursor: pointer;
+	font-weight: 500;
+	color: white;
+	user-select: none;
+}
+
+.nav-item.active::after {
+	content: "";
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	height: 3px;
+	width: 100%;
+	border-bottom: 3px solid var(--underline-color, #00a826);
+	border-radius: 2px 2px 0 0;
+}
+
+.green-underline {
+	--underline-color: #00a826;
+}
+
+.red-underline {
+	--underline-color: #e63946;
+}
+
+.orange-underline {
+	--underline-color: #f4a261;
+}
+
+.blue-underline {
+	--underline-color: #3a86ff;
+}
+
+.yellow-underline {
+	--underline-color: #ffbe0b;
+}

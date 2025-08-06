@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+Project Overview & Implementation details:
 
-First, run the development server:
+Task - Create a login + SignUp using NextJS
 
-```bash
+Features Added
+
+1) Developed a login page using NextJS with look and feel close as possible to the requirement given.
+2) Used the provided assets
+3) Login modal on click on CTA Login button
+4) All the texts from API
+5) Mock sign in request to:
+    https://fn-uks-dev-eng-fe-mock-svc.azurewebsites.net/api/sign-in
+    Request body: { “email”: string, “password”: string }
+
+6) After a successful request, print in the console the message “Welcome, ${name}”
+   The following validations are required:
+   Email validation
+   Password validation (min 8 characters)
+   Both inputs are required
+   Provide UI feedback when a validation isn’t met
+
+7) Change the brand colour when the various tabs are clicked. For example when Sports is selected, the
+    Footer CTA colour and navigation tab underline are green (#00a826). You are free to choose the
+    other brand colours.  
+
+******************************
+Bonus Requirements Implemented
+*********************************
+
+1)  Sign Up modal created
+2)  Unit tests for all the components and API routes
+3)  Added TypeScript for TypeSafty
+4)  Validation for Sign up modal.
+
+
+How it looks
+****************
+
+![Application Screenshot](public/assets/BetWayHome.png "BetWay Home")
+![Application Screenshot](public/assets/Login.png "BetWay Login")
+![Application Screenshot](public/assets/signup.png "BetWay Sign Up")
+![Application Screenshot](public/assets/validation.png "Validation")
+![Application Screenshot](public/assets/validation_signup.png "Validation-signup")
+
+
+Tech-Stack
+************
+
+NextJS, TypeScript, Jest, React Testing Library
+
+**********************************************
+
+How to Run & Test
+*********************
+
+Prerequisites Before running the application, ensure you have:
+
+Node.js (v16 or higher recommended)
+
+npm or yarn package manager
+
+git clone [[repository-url](https://github.com/kishorjoseph/betway-tech-test.git)] 
+
+Install dependencies: npm install
+
+4.Start the React development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+http://localhost:3000/
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To run all the test - npm run test.
